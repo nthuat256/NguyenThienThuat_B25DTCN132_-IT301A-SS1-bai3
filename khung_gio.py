@@ -7,7 +7,7 @@ def parse_hour(text):
     text = text.strip()
     if len(text) != 5 or text[2] != ":":
         return None
-    if not (text[0].isdigit() and text[1].isdigit() and text[3].isdigit() and text[4].isdigit()):
+    if not ("0" <= text[0] <= "9" and "0" <= text[1] <= "9" and "0" <= text[3] <= "9" and "0" <= text[4] <= "9"):
         return None
     hour = int(text[:2])
     minute = int(text[3:])
