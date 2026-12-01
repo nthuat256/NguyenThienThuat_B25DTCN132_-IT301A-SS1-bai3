@@ -61,7 +61,7 @@ Gọi n là số dòng thời điểm đầu vào.
 | count_by_hour(times) | O(n), mỗi dòng được duyệt và xử lý một lần. | O(1), luôn dùng đúng 24 ô đếm, không phụ thuộc n. |
 | peak_hour_message(times) | O(n), đếm n dòng rồi duyệt thêm đúng 24 ô. | O(1), ngoài 24 ô đếm chỉ có một số biến đếm. |
 
-If lưu tất cả giờ vào một list rồi sắp xếp, thời gian thường là O(n log n) và bộ nhớ phụ là O(n) vì phải lưu từng dòng hợp lệ. Cách 24 ô đếm chỉ cần O(n) thời gian và O(1) bộ nhớ phụ. Cách đếm cũng không cần sắp xếp vì chỉ cần so sánh 24 số đếm.
+Nếu lưu tất cả giờ vào một list rồi sắp xếp, thời gian thường là O(n log n) và bộ nhớ phụ là O(n) vì phải lưu từng dòng hợp lệ. Cách 24 ô đếm chỉ cần O(n) thời gian và O(1) bộ nhớ phụ. Cách đếm cũng không cần sắp xếp vì chỉ cần so sánh 24 số đếm.
 
 ## 6. Thêm khung giờ vắng nhất
 
